@@ -482,6 +482,7 @@ fn parse_type<R: Read>(ctx: &mut ParseCtx<R>, attributes: Vec<XmlAttribute>) -> 
     let mut bitvalues = None;
     let mut comment = None;
     let mut deprecated = None;
+    let mut nodiscard = None;
 
     let mut code = String::new();
     let mut markup = Vec::new();
@@ -504,6 +505,7 @@ fn parse_type<R: Read>(ctx: &mut ParseCtx<R>, attributes: Vec<XmlAttribute>) -> 
         "bitvalues"      => bitvalues      = Some(a.value),
         "comment"        => comment        = Some(a.value),
         "deprecated"     => deprecated     = Some(a.value),
+        "nodiscard"      => nodiscard      = Some(a.value),
     }
 
     match_elements_combine_text! {ctx, attributes, code,
@@ -682,6 +684,7 @@ fn parse_type<R: Read>(ctx: &mut ParseCtx<R>, attributes: Vec<XmlAttribute>) -> 
         bitvalues,
         deprecated,
         comment,
+        nodiscard,
         spec: if members.len() > 0 {
             TypeSpec::Members(members)
         } else if let Some(proto) = proto {

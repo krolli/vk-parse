@@ -288,6 +288,12 @@ pub struct Type {
         serde(default, skip_serializing_if = "is_default")
     )]
     pub deprecated: Option<String>,
+
+    #[cfg_attr(
+        feature = "serialize",
+        serde(default, skip_serializing_if = "is_default")
+    )]
+    pub nodiscard: Option<String>,
 }
 
 /// The contents of a type definition.
