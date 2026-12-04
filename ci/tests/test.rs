@@ -521,3 +521,8 @@ test_version! {test_v1_4_362, 1, 4, 362, "/xml"}
 test_version! {test_v1_4_363, 1, 4, 363, "/xml"}
 test_version! {test_v1_4_364, 1, 4, 364, "/xml"}
 test_version! {test_v1_4_365, 1, 4, 365, "/xml"}
+test_version! {test_v1_4_366, 1, 4, 366, "/xml"}
+test_version! {test_v1_4_367, 1, 4, 367, "/xml"}
+test_version! {test_v1_4_368, 1, 4, 368, "/xml"}
+test_version! {test_v1_4_369, 1, 4, 369, "/xml"}
+test_version! {test_v1_4_370, 1, 4, 370, "/xml"}
